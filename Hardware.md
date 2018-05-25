@@ -18,6 +18,8 @@ Here's a brief overview of the components I plan to use in this project:
 
 * USB ELM327 interface
 
-* GPS Receiver
+* ~~GPS Receiver~~
 
 * OBD-II extension cable with inline switch
+
+* IoT Bit 4G LTE + GPS Hat for Raspberry Pi
